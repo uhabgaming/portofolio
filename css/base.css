@@ -1,0 +1,27 @@
+:root{color-scheme:dark;--bg:#030617;--fg:#f4f6ff;--mut:#aab4cf;--card:#0b1128d9;--line:#ffffff1c;--blue:#3b82f6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 Verdana,system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:50%;translate:-50%;display:flex;gap:4px;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px);z-index:5}
+nav a{color:var(--fg);text-decoration:none;font-size:13px;font-weight:700;padding:6px 14px;border-radius:11px}
+nav a.on{background:var(--blue)}
+section{max-width:1040px;margin:auto;padding:110px 22px 40px}
+h2{font-size:clamp(28px,5vw,42px);text-align:center;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+small,.box p{color:var(--mut)}
+button{font:700 14px Verdana,sans-serif;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 18px;cursor:pointer}
+footer{text-align:center;padding:40px 16px;color:var(--mut);font-size:13px}
+:root{--ease:cubic-bezier(.22,1,.36,1);--spring:linear(0,.36 12%,.83 24%,1.08 36%,1.1 45%,1.01 62%,.98 75%,1);--fast:.16s;--med:.5s;--slow:.8s}
+.box,.soc,nav{background:linear-gradient(135deg,#ffffff1f,#ffffff08);border:1px solid #ffffff30;backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);box-shadow:inset 0 1px 0 #ffffff40,0 12px 40px #0006}
+nav{border-radius:40px}
+nav a{position:relative;border-radius:30px;transition:scale var(--fast) var(--ease)}
+nav a.on{background:none}
+#pill{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:30px;background:linear-gradient(180deg,#60a5facc,#2563ebaa);box-shadow:inset 0 1px 2px #fff9,0 0 18px #3b82f6aa;transition:translate var(--slow) var(--spring),width var(--slow) var(--spring),scale var(--med) var(--spring)}
+#pill.go{scale:1.12 .86}
+.rv{opacity:0;translate:0 var(--y,40px);scale:.94;transition:opacity var(--med) var(--ease),translate var(--slow) var(--spring),scale var(--slow) var(--spring);transition-delay:calc(var(--i)*90ms)}
+.rv.in{opacity:1;translate:0;scale:1}
+button{transition:transform var(--fast) var(--ease),background var(--med);transform-origin:center}
+button:active,nav a:active{transform:scale(.93);scale:.96}
+@media(prefers-reduced-motion:reduce){*,::view-transition-group(*){transition:none!important;animation:none!important}.rv,h1 span{opacity:1;translate:0;scale:1;filter:none}}

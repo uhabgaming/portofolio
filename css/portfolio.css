@@ -1,0 +1,7 @@
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:22px}
+button[aria-pressed=true]{background:var(--blue)}
+#list .box{cursor:pointer}
+#modal{position:fixed;inset:0;display:grid;place-items:center;padding:24px;background:#0009;z-index:9}
+#modal[hidden]{display:none}
+#modal .box{max-width:460px;width:100%}
+::view-transition-group(*){animation-duration:.6s;animation-timing-function:var(--spring)}
