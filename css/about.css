@@ -1,9 +1,10 @@
 .about{display:grid;grid-template-columns:1.1fr 260px 1fr;gap:32px;align-items:center}
 .hi{font-size:clamp(30px,4vw,44px);line-height:1.15}
 .hi em{display:block;font-style:normal;color:var(--blue)}
-.foto{aspect-ratio:3/4;border-radius:130px 130px 18px 18px;background:linear-gradient(#3b82f6,#a855f7);display:grid;place-items:center;font-size:64px;font-weight:700;overflow:hidden}
-.foto img{grid-area:1/1;width:100%;height:100%;object-fit:cover}
+.foto{display:block;font-size:0}
+.foto img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 40px #3b82f655);-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
 .foto span{grid-area:1/1}
-@media(max-width:760px){.about{grid-template-columns:1fr;text-align:center}.foto{width:220px;margin:auto}}
-.foto img{object-position:bottom}
+@media(max-width:760px){.about{grid-template-columns:1fr;text-align:center}.foto{width:240px;margin:auto}}
 .sub{text-align:center;margin:60px 0 18px}
+.edu{display:flex;gap:14px;align-items:center}.edu img,.edu i{width:48px;height:48px;flex:none;object-fit:contain}.edu i{display:grid;place-items:center;border-radius:50%;background:var(--blue);font-style:normal;font-weight:700;font-size:14px}
+.edu img.ico{width:56px;height:56px;padding:6px;border-radius:14px;background:#fffffff0}

@@ -5,3 +5,5 @@ button[aria-pressed=true]{background:var(--blue)}
 #modal[hidden]{display:none}
 #modal .box{max-width:460px;width:100%}
 ::view-transition-group(*){animation-duration:.6s;animation-timing-function:var(--spring)}
+.thumb{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border-radius:10px;margin-bottom:12px;display:block}
+#modal .box{max-width:760px;max-height:92vh;overflow:auto}#modal img{width:100%;max-height:60vh;object-fit:contain;border-radius:10px;margin-bottom:12px;display:block}
