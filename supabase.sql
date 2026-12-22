@@ -8,7 +8,7 @@ create table public.comments(
   id bigint generated always as identity primary key,
   name text not null check (char_length(name) between 1 and 60),
   body text not null check (char_length(body) between 1 and 500),
-  avatar_url text check (avatar_url like 'sb_publishable_0xtW-1hnVV4LmeuUEMGmOg_RU0BA3R0'),
+  avatar_url text check (avatar_url like 'https://xrwtkbdkjjlwwqbdjbvu.supabase.co'),
   created_at timestamptz not null default now());
 alter table public.messages enable row level security;
 alter table public.comments enable row level security;
